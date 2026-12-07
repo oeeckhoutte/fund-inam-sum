@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "kdf": {
+    "alg": "argon2id",
+    "m": 131072,
+    "t": 3,
+    "p": 1,
+    "salt": "HcEqcB8OX+6qmTNqrVTbatJ3upKsTUOkWK+8C3RZC0E="
+  },
+  "check": "SEN2MXgwv765A0zw8MmgucvBCgA05nkhTip+TsXKR1wZj03y57aAmT7ZHSo19ilwqHr24rmi0pPGg8o1"
+}
